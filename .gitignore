@@ -1,0 +1,15 @@
+.DS_store
+.ipynb_checkpoints
+.ipynb_checkpoints/* 
+__pycache__/*
+eat_pytorch_datasets
+*.pt
+data/
+data/tensorboard
+data/mnist 
+mnist
+*.png
+*.zip
+eat_pytorch_datasets/
+checkpoint
+
